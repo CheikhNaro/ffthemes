@@ -14,9 +14,9 @@ A collection of Fastfetch themes with an interactive selector and sequential ima
 ## 📋 Prerequisites
 
 - **Fastfetch**: The main system information tool.
-- **Gum**: (Optional) For the interactive theme selection menu.
-- **ImageMagick**: (Optional) For automatic image padding adjustment.
-- **Compatible terminal**: For image display.
+- **Gum**: For the interactive theme selection menu.
+- **ImageMagick**: For automatic image padding adjustment.
+- **Compatible terminal** (kitty, wezterm, ghostty, etc...) : For image display.
 
 ## 🚀 Installation
 
