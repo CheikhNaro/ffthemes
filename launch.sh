@@ -8,8 +8,8 @@ STATE_FILE="$CONFIG_DIR/current_state"
 FIXED_FLAG="$CONFIG_DIR/.fixed_logo"
 
 # ─── Thème par défaut si inexistant ───
-[ ! -f "$THEME_FILE" ] && echo "JujutsuKaisen" > "$THEME_FILE"
-THEME=$(cat "$THEME_FILE" 2>/dev/null || echo "JujutsuKaisen")
+[ ! -f "$THEME_FILE" ] && echo "JJK" > "$THEME_FILE"
+THEME=$(cat "$THEME_FILE" 2>/dev/null || echo "JJK")
 
 # ─── Fonction de détection du type de logo et lancement ───
 run_fastfetch() {
@@ -31,11 +31,11 @@ run_fastfetch() {
     else
         # 2. C'est une image (PNG, JPG, WEBP, GIF...)
         if [[ -n "$KITTY_WINDOW_ID" || "$TERM" == "xterm-kitty" ]]; then
-            logo_type="kitty"
+            logo_type="kitty-direct"
         elif [[ "$TERM_PROGRAM" == "WezTerm" || -n "$WEZTERM_PANE" || "$TERM" == "wezterm" ]]; then
-            logo_type="kitty"
+            logo_type="kitty-direct"
         elif [[ "$TERM_PROGRAM" == "ghostty" || "$TERM" == "xterm-ghostty" ]]; then
-            logo_type="kitty"
+            logo_type="kitty-direct"
         elif [[ "$TERM" == "foot" || "$TERM" == foot-* ]]; then
             logo_type="sixel"
         else
@@ -156,7 +156,7 @@ fi
 # ─── Mise à jour config.jsonc ───
 sed -i -E "s|\"source\": [^,]+,?|\"source\": \"$IMAGE_SOURCE\",|" "$CONFIG_FILE"
 sed -i -E "s|\"top\": [0-9]+|\"top\": $PAD_TOP|" "$CONFIG_FILE"
-sed -i -E "s|\"right\": [0-9]+|\"right\": 1|" "$CONFIG_FILE"
+# sed -i -E "s|\"right\": [0-9]+|\"right\": 1|" "$CONFIG_FILE"
 
 # ─── Lancement ───
 run_fastfetch "$IMAGE_SOURCE" "$@"
