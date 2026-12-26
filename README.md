@@ -1,11 +1,6 @@
-## GNOME
+## DEMO
 
-https://github.com/user-attachments/assets/43485a87-a9a7-4221-a5d7-df082bb19041
-
-## Hyprland
-
-https://github.com/user-attachments/assets/acdf7d2c-8954-4740-a73c-a4460cd5ffea
-
+https://github.com/user-attachments/assets/a46fb09d-b165-4a25-a693-f34870861f11
 
 # Fastfetch Anime Themes
 
