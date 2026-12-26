@@ -57,8 +57,8 @@ alias fastfetchTheme="$HOME/.config/fastfetch/fftheme.sh"
 alias fft=fastfetchTheme
 alias ff="$HOME/.config/fastfetch/launch.sh"
 alias fastfetch='ff'
-alias logo_toggle="$HOME/.config/fastfetch/logo_toggle.sh"
-alias logofix=logo_toggle
+alias pin="$HOME/.config/fastfetch/logo_toggle.sh"
+alias unpin="$HOME/.config/fastfetch/logo_toggle.sh"
 
 if isatty stdout
     and test "$TERM" != dumb
@@ -76,8 +76,8 @@ alias fastfetchTheme="$HOME/.config/fastfetch/fftheme.sh"
 alias fft=fastfetchTheme
 alias ff="$HOME/.config/fastfetch/launch.sh"
 alias fastfetch='ff'
-alias logo_toggle="$HOME/.config/fastfetch/logo_toggle.sh"
-alias logofix=logo_toggle
+alias pin="$HOME/.config/fastfetch/logo_toggle.sh"
+alias unpin="$HOME/.config/fastfetch/logo_toggle.sh"
 
 if [[ $- == *i* ]]; then
     if [[ -t 1 ]] \
@@ -99,13 +99,15 @@ def --env ff [] {
 def --env fastfetchTheme [...args] {
     ^($env.HOME | path join ".config/fastfetch/fftheme.sh") ...$args
 }
-def --env logo_toggle [...args] {
+def --env pin [...args] {
+    ^($env.HOME | path join ".config/fastfetch/logo_toggle.sh") ...$args
+}
+def --env unpin [...args] {
     ^($env.HOME | path join ".config/fastfetch/logo_toggle.sh") ...$args
 }
 alias fastfetch = ff
 alias fft = fastfetchTheme
 alias fastfetchthemes = fft
-alias logofix = logo_toggle
 
 if $nu.is-interactive and (($env.TERM? | default "") != "dumb") and ((($env.INTEGRATED_TERMINAL? | default "") + ($env.ANTIGRAVITY_IDE? | default "") + ($env.VSCODE_INJECTION? | default "") + ($env.ZED_TERM? | default "")) == "") and (($env.TERM_PROGRAM? | default "") != "Zed") and (($env.FASTFETCH_SHOWN? | default "") == "") {
     ff

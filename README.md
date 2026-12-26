@@ -1,6 +1,11 @@
-## DEMO
+## GNOME
 
-https://github.com/user-attachments/assets/a46fb09d-b165-4a25-a693-f34870861f11
+https://github.com/user-attachments/assets/43485a87-a9a7-4221-a5d7-df082bb19041
+
+## Hyprland
+
+https://github.com/user-attachments/assets/acdf7d2c-8954-4740-a73c-a4460cd5ffea
+
 
 # Fastfetch Anime Themes
 
@@ -30,7 +35,7 @@ A collection of Fastfetch themes with an interactive selector and sequential ima
    The installer will:
    - Copy the configuration to `~/.config/fastfetch/`
    - Make the scripts executable
-   - Add the aliases (`ff`, `fft`, `fastfetchTheme`, `fastfetch`, `logo_toggle`, `logofix`) to your shell config: `~/.config/fish/config.fish`, `~/.zshrc`, `~/.bashrc` and/or `~/.config/nushell/config.nu`
+   - Add the aliases (`ff`, `fft`, `fastfetchTheme`, `fastfetch`, `pin`, `unpin`) to your shell config: `~/.config/fish/config.fish`, `~/.zshrc`, `~/.bashrc` and/or `~/.config/nushell/config.nu`
    - Add the automatic Fastfetch display when opening a terminal for each detected shell
 
 3. **Reload your shell** (or open a new terminal):
@@ -49,7 +54,7 @@ A collection of Fastfetch themes with an interactive selector and sequential ima
 
 - **`fft`** or **`fastfetchTheme`**: Open the theme selector.
 - **`ff`** or **`fastfetch`**: Lance Fastfetch avec rotation d'images.
-- **`logo_toggle`** ou **`logofix`**: Alterne entre mode rotation et mode logo fixe.
+- **`pin`** ou **`unpin`**: Alterne entre mode rotation et mode logo fixe.
 
 Le mode est sauvegardé automatiquement d'un lancement à l'autre grâce au fichier `.fixed_logo`.
 
